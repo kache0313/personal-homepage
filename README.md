@@ -13,3 +13,9 @@
 目前可以直接使用浏览器打开 `index.html` 查看页面。
 
 Docker 运行方式将在后续学习和实践中补充。
+## Docker 单容器运行
+
+### 构建镜像
+
+```bash
+docker build -t personal-homepage:1.0 .
