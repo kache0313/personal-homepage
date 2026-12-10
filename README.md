@@ -112,3 +112,6 @@ proxy_pass http://web:80;
 ### depends_on 的限制
 
 `depends_on` 可以控制容器的启动顺序，使 Compose 先启动 `web`，再启动 `proxy`。但是它只保证容器启动，不保证 web 中的程序已经准备好接收请求。需要严格判断服务是否就绪时，应配置 `healthcheck`，并根据健康状态管理依赖。
+## 运行截图
+
+![通过 Docker Compose 访问个人主页](screenshots/homepage.png)
